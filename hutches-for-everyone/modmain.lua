@@ -84,12 +84,12 @@ AddModRPCHandler(id_table.namespace, id_table.id, function(player, name)
 		return
 	end
 
-	if not name or name == "" then
+	if type(name) ~= "string" or name == "" then
 		player.components.talker:Say(strings.system.rename_usage)
 		return
 	end
 
-	if #name > 30 then
+	if name:utf8len() > 30 then
 		player.components.talker:Say(strings.system.name_too_long)
 		return
 	end
@@ -121,8 +121,8 @@ end)
 
 AddUserCommand("rename_hutch", {
 	aliases = { "rh" },
-	prettyname = "Rename Hutch",
-	desc = "Rename your own Hutch with a custom name.",
+	prettyname = strings.system.command_name,
+	desc = strings.system.command_desc,
 	permission = 0,
 	params = { "name", "n2", "n3", "n4", "n5" },
 	paramsoptional = { false, true, true, true, true },

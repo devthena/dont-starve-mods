@@ -31,9 +31,9 @@ Both mods expose two options in the mod settings menu:
 
 ## Localization
 
-Both mods support localization. English strings are defined in `scripts/cfe_strings.lua` (CFE) / `scripts/hfe_strings.lua` (HFE). To add a new language, create a file at `scripts/locale/<lang>.lua` returning a table that overrides any keys from the mod's strings file.
+Both mods support localization. English strings are defined in `scripts/cfe_strings.lua` (CFE) / `scripts/hfe_strings.lua` (HFE). To add a new language, create a file at `scripts/cfe_locale/<lang>.lua` (CFE) / `scripts/hfe_locale/<lang>.lua` (HFE) returning a table that overrides any keys from the mod's strings file. Then add the same language to `modinfo.lua`: its text (description, setting labels and options) is translated inline with `ChooseTranslationTable`, because DST loads `modinfo.lua` in a sandbox that can't load other files.
 
-Currently supported languages: **English**, **Simplified Chinese** (`zh`)
+Currently supported languages: **English**, **Simplified Chinese** (`zh`), **Traditional Chinese** (`zht`)
 
 Example locale file structure:
 

@@ -4,6 +4,8 @@ local strings = {
 		rename_usage = "Usage: /rename_chester <name>",
 		name_too_long = "That name is too long!",
 		companion_missing = "Oh no... Chester is missing!",
+		command_name = "Rename Chester",
+		command_desc = "Rename your own Chester with a custom name.",
 	},
 	name_taken = {
 		DEFAULT = "Hm, maybe another name.",
@@ -71,7 +73,7 @@ local strings = {
 }
 
 local lang = LOC.GetLocaleCode()
-local ok, locale = pcall(require, "locale/" .. lang)
+local ok, locale = pcall(require, "cfe_locale/" .. lang)
 
 if ok then
 	for group, entries in pairs(locale) do

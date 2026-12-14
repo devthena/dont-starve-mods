@@ -116,21 +116,21 @@ local function SetNormalLight(inst)
 	inst.Light:SetRadius(LIGHT_RADIUS)
 	inst.Light:SetIntensity(LIGHT_INTENSITY)
 	inst.Light:SetFalloff(LIGHT_FALLOFF)
-	inst.Light:SetColour(table.unpack(NORMAL_LIGHT_COLOUR))
+	inst.Light:SetColour(unpack(NORMAL_LIGHT_COLOUR))
 end
 
 local function SetDimLight(inst)
 	inst.Light:SetRadius(DIM_LIGHT_RADIUS)
 	inst.Light:SetIntensity(DIM_LIGHT_INTENSITY)
 	inst.Light:SetFalloff(DIM_LIGHT_FALLOFF)
-	inst.Light:SetColour(table.unpack(NORMAL_LIGHT_COLOUR))
+	inst.Light:SetColour(unpack(NORMAL_LIGHT_COLOUR))
 end
 
 local function SetMusicLight(inst)
 	inst.Light:SetRadius(LIGHT_RADIUS)
 	inst.Light:SetIntensity(LIGHT_INTENSITY)
 	inst.Light:SetFalloff(LIGHT_FALLOFF)
-	inst.Light:SetColour(table.unpack(MUSIC_LIGHT_COLOUR))
+	inst.Light:SetColour(unpack(MUSIC_LIGHT_COLOUR))
 end
 
 local function LightBattery(item)
@@ -418,7 +418,7 @@ local function create_hutch()
 	inst.Light:SetRadius(LIGHT_RADIUS)
 	inst.Light:SetIntensity(LIGHT_INTENSITY)
 	inst.Light:SetFalloff(LIGHT_FALLOFF)
-	inst.Light:SetColour(table.unpack(NORMAL_LIGHT_COLOUR))
+	inst.Light:SetColour(unpack(NORMAL_LIGHT_COLOUR))
 	inst.Light:Enable(false)
 
 	inst.reskin_tool_cannot_target_this = true

@@ -3,7 +3,7 @@ local T = ChooseTranslationTable
 name = "Hutches for Everyone"
 description = T({
 	[[
-Version v0.6.0 (BETA)
+Version v1.0.0
 
 This mod spawns a Star-Sky for each player entering the Caves, giving all players their very own Hutch!
 
@@ -18,7 +18,7 @@ Rename your Hutch using chat commands:
 Note: This mod does not spawn a Fugu or Music Box Hutch. The player is still responsible for its transformation.
 ]],
 	zh = [[
-版本 v0.6.0（测试版）
+版本 v1.0.0
 
 此模组会为每位进入洞穴的玩家生成一个星空，让所有玩家都拥有属于自己的哈奇！
 
@@ -49,7 +49,7 @@ Note: This mod does not spawn a Fugu or Music Box Hutch. The player is still res
 ]],
 })
 author = "Athena"
-version = "0.6.0"
+version = "1.0.0"
 api_version = 10
 
 configuration_options = {
